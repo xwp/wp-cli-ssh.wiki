@@ -23,7 +23,7 @@ $ composer require x-team/wp-cli-ssh
 ```
 
 1. Add a ssh server to your wp-cli.local.yml or your wp-cli.yml file :
-```yaml
+```
 ssh:
   vagrant:
     # The %pseudotty% placeholder gets replaced with -t or -T depending on whether you're piping output
