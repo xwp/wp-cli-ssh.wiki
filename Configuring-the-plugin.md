@@ -1,6 +1,6 @@
 This plugin was made to simplify wp-cli administration when running your WordPress website on multiple server at the same time. 
 
-Let's say you are using [Varying-Vagrant-Vagrants](https://github.com/10up/varying-vagrant-vagrants) to run your website on your local environment and you want to use wp-cli to send your query to the vagrant box.
+Let's say you are using [Varying-Vagrant-Vagrants](https://github.com/10up/varying-vagrant-vagrants) to run your website on your local environment and you want to use wp-cli to send your command to the vagrant box.
 
 Normally those are the steps required to achieve this :
 ```bash
@@ -47,8 +47,10 @@ One can easily create an alias in `~/.bash_profile`:
 ```bash
 alias='wp ssh --host=vagrant' #or some other hosts
 ```
-
-
+Now you can write your command like usual :
+```bash
+$ wp plugin status
+```
 ***
 
 **Hard core developer bonus :**
