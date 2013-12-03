@@ -1,4 +1,4 @@
-This plugin was made to simplify wp-cli administration when running your WordPress website on multiple server at the same time. 
+This plugin was made to simplify WP-CLI tasks when running your WordPress website on multiple server at the same time. 
 
 Let's say you are using [Varying-Vagrant-Vagrants](https://github.com/10up/varying-vagrant-vagrants) to run your website on your local environment and you want to use WP-CLI to send your command to the vagrant box.
 
