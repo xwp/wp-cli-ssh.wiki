@@ -23,15 +23,15 @@ $ composer require x-team/wp-cli-ssh
 ```
 
 1. Add a ssh server to your wp-cli.local.yml or your wp-cli.yml file :
-```
+```yaml
 ssh:
   vagrant:
     # The %pseudotty% placeholder gets replaced with -t or -T depending on whether you're piping output
     # The %cmd% placeholder is replaced with the originally-invoked WP-CLI command
     cmd: vagrant ssh-config > /tmp/vagrant_ssh_config && ssh -q %pseudotty% -F /tmp/vagrant_ssh_config default %cmd%
-     # Passed to WP-CLI on the remote server via --url
+    # Passed to WP-CLI on the remote server via --url
     url: local-www.yourawesomewebsite.com
-     # We cd to this path on the remote server before running WP-CLI
+    # We cd to this path on the remote server before running WP-CLI
     path: /your/vvv/path/
 ```
 1. Now you can go to the root of your project and do :
