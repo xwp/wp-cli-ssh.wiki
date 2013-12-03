@@ -47,7 +47,7 @@ Voilà!
 **Bonus :**
 Tired of writing `--host=vagrant`?
 
-One can easily create an alias in `~/.bash_profile`:
+You can easily create an alias in `~/.bash_profile`:
 ```bash
 alias='wp ssh --host=vagrant' #or some other hosts
 ```
