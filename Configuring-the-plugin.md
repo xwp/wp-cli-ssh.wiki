@@ -2,13 +2,13 @@ This plugin was made to simplify WP-CLI tasks when running your WordPress websit
 
 Let's say you are using [Varying-Vagrant-Vagrants](https://github.com/10up/varying-vagrant-vagrants) to run your website on your local environment and you want to use WP-CLI to send your command to the vagrant box.
 
-Normally those are the steps required to achieve this :
+Normally those are the steps required to achieve this:
 ```bash
-$ cd /your/wordpress/root/
+$ cd ~/Sites/vvv/www/example.com/
 $ vagrant ssh
-$ cd /your/wordpress/root/
-$ wp plugin status #this generate your output
-$ exit;
+$ cd /srv/www/example.com/
+$ wp plugin status # this generates your output
+$ exit
 ```
 
 Not very practical!
@@ -16,13 +16,13 @@ Not very practical!
 **With wp-cli-ssh you can automated this with only a few lines of code.**
 **Requires wp-cli >= v0.13**
 
-1. Install WP-CLI-SSH with composer :
+1. Install WP-CLI-SSH with composer:
 ```bash
 $ cd ~/.wp-cli; 
 $ composer require x-team/wp-cli-ssh
 ```
 
-1. Add a ssh server to your wp-cli.local.yml or your wp-cli.yml file:
+1. Add a ssh server to your `wp-cli.local.yml` or your `wp-cli.yml` file:
 ```yaml
 ssh:
   vagrant:
