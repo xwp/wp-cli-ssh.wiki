@@ -22,7 +22,7 @@ $ cd ~/.wp-cli;
 $ composer require x-team/wp-cli-ssh
 ```
 
-1. Add a ssh server to your wp-cli.local.yml or your wp-cli.yml file :
+1. Add a ssh server to your wp-cli.local.yml or your wp-cli.yml file:
 ```yaml
 ssh:
   vagrant:
@@ -34,36 +34,35 @@ ssh:
     # We cd to this path on the remote server before running WP-CLI
     path: /your/vvv/path/
 ```
-1. Now you can go to the root of your project and do :
+1. Now you can go to the root of your project and do:
 ```bash
 $ wp ssh plugin status --host=vagrant
 ```
 
 Voilà!
 
-
 ***
 
-**Bonus :**
+**Bonus:**
 Tired of writing `--host=vagrant`?
 
 You can easily create an alias in `~/.bash_profile`:
 ```bash
-alias='wp ssh --host=vagrant' #or some other hosts
+alias wpv='wp ssh --host=vagrant' #or some other host
 ```
-Now you can write your command like usual :
+Now you can write your command:
 ```bash
-$ wp plugin status
+$ wpv plugin status
 ```
 ***
 
-**Hardcore developer bonus :**
+**Hardcore developer bonus:**
 
 Want to forward your wp-cli command to some external server that you can only access through a jump server?
 
 Oh my unicorn! We can do that? 
 
-Of course! Here is how (in wp-cli.local.yml or your wp-cli.yml file) :
+Of course! Here is how (in wp-cli.local.yml or your wp-cli.yml file):
 ```yaml
 ssh:
   superjumpserver:
@@ -72,7 +71,7 @@ ssh:
     path: /your/staging/server/path/
 ```
 
-And voilà !
+And voilà!
 ```bash
 $ wp ssh plugin status --host=superjumpserver
 ```
