@@ -14,7 +14,7 @@ $ exit;
 Not very practical!
 
 **With wp-cli-ssh you can automated this with only a few lines of code.**
-**Requires wp-cli > v0.13**
+**Requires wp-cli >= v0.13**
 
 1. Install WP-CLI-SSH with composer :
 ```bash
