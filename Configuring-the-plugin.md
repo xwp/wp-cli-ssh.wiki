@@ -57,7 +57,7 @@ $ wp plugin status
 ```
 ***
 
-**Hard core developer bonus :**
+**Hardcore developer bonus :**
 
 Want to forward your wp-cli command to some external server that you can only access through a jump server?
 
