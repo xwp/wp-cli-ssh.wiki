@@ -18,7 +18,7 @@ Not very practical!
 
 1. Install WP-CLI-SSH with composer (if you installed WP-CLI to a different location, use it instead of `~/.wp-cli`):
 ```bash
-$ cd ~/.wp-cli && composer require x-team/wp-cli-ssh
+$ cd ~/.wp-cli && composer require x-team/wp-cli-ssh:dev-master
 ```
 
 1. Add a ssh server to your `wp-cli.local.yml` or your `wp-cli.yml` file:
